@@ -1,6 +1,6 @@
 {
   "component": "rmg",
-  "version": "6.0.22.#841-add-multiple-stations-to-branch.db42787",
+  "version": "6.0.23.#843-add-station-range-preview.b0c6878",
   "environment": "UAT",
   "instance": "GitHub"
 }
